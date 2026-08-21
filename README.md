@@ -3,7 +3,7 @@
 **`Desenvolvedor Fullstack`**
 
 
-Me chamo Lucas Damasio. Tenho `Ensino Médio completo` e atualmente estou cursando `Análise e Desenvolvimento de Sistemas` na **`Faculdade de Tecnologia de Guarulhos`**. Tenho paixão por desenvolvimento de jogos e possuo bastante experiência em Unity e Godot.
+Me chamo Lucas Damasio. Atualmente estou cursando `Análise e Desenvolvimento de Sistemas` na **`Faculdade de Tecnologia de Guarulhos`**. Tenho paixão por desenvolvimento de jogos e possuo bastante experiência em Unity e Godot.
 
 - - - 
 ### Linguagens e Tecnologias
